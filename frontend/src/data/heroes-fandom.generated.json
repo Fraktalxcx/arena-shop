@@ -1,0 +1,1510 @@
+{
+  "Тигрил": {
+    "wikiTitle": "Tigreal",
+    "portraitUrl": "/heroes/tigreal.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль"
+    ],
+    "summary": "Tigreal is the rising star of the Moniyan Empire. But in a battle, the Second Army that he was leading went deep into the enemy territory alone under the orders of high-level officials and suffered heavy losses, for which Tigreal was eventu"
+  },
+  "Хуфра": {
+    "wikiTitle": "Khufra",
+    "portraitUrl": "/heroes/khufra.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Контроль"
+    ],
+    "summary": "The ruler of the ancient city of Tivacan was furious, cold blooded and greedy. In order to obtain the help of the astrologers, the astrologer Esmeralda launched a crazy pursuit. Esmeralda was bewitched by him at first, but she awakened and "
+  },
+  "Фредринн": {
+    "wikiTitle": "Fredrinn",
+    "portraitUrl": "/heroes/fredrinn.png",
+    "role": "Танк",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Преследование"
+    ],
+    "summary": "Born the son of Duke Vance, Fredrinn grew up into a gifted adventurer, but also the notorious 'money-grubber' in Los Pecados. The crystal in his chest had long merged with his heart. The terrifying scar would never fade, and Fredrinn never "
+  },
+  "Атлас": {
+    "wikiTitle": "Atlas",
+    "portraitUrl": "/heroes/atlas.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Инициация"
+    ],
+    "summary": "Ages after ages, however, some things have gradually changed. The changes did not originate beneath the ocean but came from above. The succession of civilizations and continuous wars affected not only the land but also the seas. Everything "
+  },
+  "Эдит": {
+    "wikiTitle": "Edith",
+    "portraitUrl": "/heroes/edith.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Взрывной урон"
+    ],
+    "summary": "The island was a part of a submarine volcano. Submerged rocks and atolls were strewn all over the vicinity of the island, and the waters nearby are often shrouded in dense sea fog, which caused the wreckage of many ships that ventured to pa"
+  },
+  "Франко": {
+    "wikiTitle": "Franco",
+    "portraitUrl": "/heroes/franco.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Контроль"
+    ],
+    "summary": "Franco is the only warrior on the Frozen Ocean who can lead people in the fighter against Bane. In one battle, Franco saw through Bane's tricks and finally defeated him. Life was brought back to the Northern Vale under his leadership."
+  },
+  "Гатоткача": {
+    "wikiTitle": "Gatotkaca",
+    "portraitUrl": "/heroes/gatotkaca.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Взрывной урон"
+    ],
+    "summary": "The son of Bima and Arimbi from the Arcadhem Universe. When he was a child, he became a champion of the gods, fighting against enemies in his hometown."
+  },
+  "Хилос": {
+    "wikiTitle": "Hylos",
+    "portraitUrl": "/heroes/hylos.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Инициация"
+    ],
+    "summary": "He lives in the Misty Mountains and belongs to the Centaur race. He has the ability to convert natural magic into life force, and at the same time he can continuously punish any enemy who invades the Misty Mountains by consuming his own lif"
+  },
+  "Глу": {
+    "wikiTitle": "Gloo",
+    "portraitUrl": "/heroes/gloo.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Контроль"
+    ],
+    "summary": "Both the earth and water found within the forests of the Shadow Swamp are corrupted by the Abyss, leaving the place moist and putrid. The man's extreme hunger and fatigue, together with the endless forest that surrounded him, plunged him in"
+  },
+  "Барац": {
+    "wikiTitle": "Barats",
+    "portraitUrl": "/heroes/barats.png",
+    "role": "Танк",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Контроль"
+    ],
+    "summary": "Barats was born in such a Politan village, and he was born a naughty boy. Everyone in the village was annoyed by his trouble making nature. And such a childish personality didn't change even after Barats grew up. He had the same lust for mo"
+  },
+  "Акай": {
+    "wikiTitle": "Akai",
+    "portraitUrl": "/heroes/akai.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Контроль"
+    ],
+    "summary": "Among them was Akai, a fish seller with a monotonous routine that revolved around fishing and selling his catches. As the days went by, an exhilarating idea gradually formed in his mind: To Become a Hero!"
+  },
+  "Уран": {
+    "wikiTitle": "Uranus",
+    "portraitUrl": "/heroes/uranus.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген"
+    ],
+    "summary": "Уран — Aesthereal Defender Guardians of the Celestial Palace Lord Uranus"
+  },
+  "Джонсон": {
+    "wikiTitle": "Johnson",
+    "portraitUrl": "/heroes/johnson.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Поддержка",
+      "Контроль"
+    ],
+    "summary": "Johnson was a legend on the world of Varis, a place where speed is everything. Here, the sport of auto racing was monopolized by the rich and elite until Johnson became the first commoner to shatter that mold. But just when he shocked the w"
+  },
+  "Минотавр": {
+    "wikiTitle": "Minotaur",
+    "portraitUrl": "/heroes/minotaur.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль"
+    ],
+    "summary": "In olden times, there was once a state named Minoa in Agelta Drylands. The prince in the state, Minotaur fatally injured his father in a fit of rage, after which he exiled himself to the Minoan Labyrinth in shame and regret. When he stepped"
+  },
+  "Лолита": {
+    "wikiTitle": "Lolita",
+    "portraitUrl": "/heroes/lolita.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Контроль"
+    ],
+    "summary": "Are you curious as to how steel is made?"
+  },
+  "Белерик": {
+    "wikiTitle": "Belerick",
+    "portraitUrl": "/heroes/belerick.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Реген"
+    ],
+    "summary": "Players had a chance to redeem the hero for free for a limited time."
+  },
+  "Баксия": {
+    "wikiTitle": "Baxia",
+    "portraitUrl": "/heroes/baxia.png",
+    "role": "Танк",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Поддержка",
+      "Урон"
+    ],
+    "summary": "The roads he had walked will always be there, but the future is decided today."
+  },
+  "Грок": {
+    "wikiTitle": "Grock",
+    "portraitUrl": "/heroes/grock.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Инициация"
+    ],
+    "summary": "The stone man who signed a contract with the Ancient Ones has a kind-hearted nature and infinite power. He sleeps most of his life. After Grock woke up, he found that the Ancient Ones he was guarding had disappeared, so he carried the Castl"
+  },
+  "Инь": {
+    "wikiTitle": "Yin",
+    "portraitUrl": "/heroes/yin.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Контроль"
+    ],
+    "summary": "The young man left Floral Falls, ready to cross the vast and tumultuous sea. Before him was a whole new world, full of excitement and challenges."
+  },
+  "Пакито": {
+    "wikiTitle": "Paquito",
+    "portraitUrl": "/heroes/paquito.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "The Empire had long since ceased even trying to reclaim these lands, and the numbers of those fleeing to the Moniyan heartlands for a new life grew by the day. Those unwilling to leave their homeland remained behind and strived to make ends"
+  },
+  "Фовеус": {
+    "wikiTitle": "Phoveus",
+    "portraitUrl": "/heroes/phoveus.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Урон"
+    ],
+    "summary": "Phoveus was once a Moniyan soldier from the borders of the Lantis Mountains. His unit, consisting of fourteen hardened warriors, was well known among the locals for their reckless bravery, fighting against the Abyss using questionable yet e"
+  },
+  "Икс.Борг": {
+    "wikiTitle": "X.Borg",
+    "portraitUrl": "/heroes/x-borg.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Взрывной урон"
+    ],
+    "summary": "So you finally came out of hiding, Rooney. It's a shame that I had to burn down your precious lab to get you here."
+  },
+  "Чичи": {
+    "wikiTitle": "Cici",
+    "portraitUrl": "/heroes/cici.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Реген"
+    ],
+    "summary": "Behold, the dazzling star of the show! Oh, how I am mesmerized yet again! Let us welcome the girl who frolics in the clouds, across rooftops, and amidst the meadows. From her hands, Yoyo, her spinning companion, is launched high into the sk"
+  },
+  "Арлотт": {
+    "wikiTitle": "Arlott",
+    "portraitUrl": "/heroes/arlott.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Взрывной урон"
+    ],
+    "summary": "Ostracized for this half-demon and half-human lineage, the young Arlott joined the Demons in the Barren Lands but was betrayed by his demonic brethren during battle. However, after he was gravely wounded, he was saved by a human girl named "
+  },
+  "Авл": {
+    "wikiTitle": "Aulus",
+    "portraitUrl": "/heroes/aulus.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Врыв"
+    ],
+    "summary": "Aulus longed to become a warrior, and for that, the other Leonins had taunted him and his battleaxe. To prove his powers, Aulus held back his rage, left his clan, and went on a journey to achieve great feats. But as a Leonin, all he ever fa"
+  },
+  "Гвиневера": {
+    "wikiTitle": "Guinevere",
+    "portraitUrl": "/heroes/guinevere.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Урон"
+    ],
+    "summary": "Recently, something has been plaguing Guinevere, making her uneasy. It is said that the Paxley nobles who have a very high magical status have proposed marriage to the Baroque family. Guinevere is undoubtedly the most suitable choice and Gu"
+  },
+  "Чжоу": {
+    "wikiTitle": "Chou",
+    "portraitUrl": "/heroes/chou.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Контроль"
+    ],
+    "summary": "Chou is a gifted martial artist born in the slums. He learned the ancient oriental martial arts under the tutelage of a mysterious monk. He is agile and skilled in the use of the nunchaku."
+  },
+  "Кусака": {
+    "wikiTitle": "Jawhead",
+    "portraitUrl": "/heroes/jawhead.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Взрывной урон"
+    ],
+    "summary": "This intelligent robot developed by Henry and his wife is armed with weapons and strong defensive capabilities, and can also act as a housekeeper. It is responsible for protecting the couple's daughter little Ailee after their disappearance"
+  },
+  "Сан": {
+    "wikiTitle": "Sun",
+    "portraitUrl": "/heroes/sun.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Урон"
+    ],
+    "summary": "Before the cataclysmic upheaval awoke him, he had been slumbering for millennia."
+  },
+  "Роджер": {
+    "wikiTitle": "Roger",
+    "portraitUrl": "/heroes/roger.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Roger was once a human being. During a battle with the werewolf White Fang, he was killed by White Fang's sharp teeth and resurrected as a werewolf. Roger, who had been reborn, vowed to take revenge and eradicate the threat of the werewolve"
+  },
+  "Су Е": {
+    "wikiTitle": "Suyou",
+    "portraitUrl": "/heroes/suyou.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "As the last descendant of the Exorcists of Nuo, Suyou carried the power of the immortal deity within his body, using it to guide the people toward enlightenment. He walked the mortal plane, like a wandering swordsman, charming and uninhibit"
+  },
+  "Халид": {
+    "wikiTitle": "Khaleed",
+    "portraitUrl": "/heroes/khaleed.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Реген"
+    ],
+    "summary": "As the prince of the Artha Clan, Khaleed loved adventures. He longed to experience the once-glorious culture of the Emerald Road, dreaming that he could one day visit the vast Agelta Drylands and witness its prosperity. Ever since he was yo"
+  },
+  "Олдос": {
+    "wikiTitle": "Aldous",
+    "portraitUrl": "/heroes/aldous.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Поддержка"
+    ],
+    "summary": "A guard of the Minos Labyrinth, who kept his pledge even after the kingdoms fall. He has blocked off intruders who covered the kingdoms heritage for a century with an unusually huge arm."
+  },
+  "Бальмонд": {
+    "wikiTitle": "Balmond",
+    "portraitUrl": "/heroes/balmond.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Реген"
+    ],
+    "summary": "Over twenty years later, Balmond had grown into a mighty Orc under his father's teaching. And during this time, the demons' brutality had instilled Balmond with deep, dark memories, only making him yearn even more for the day when the Orcs "
+  },
+  "Зилонг": {
+    "wikiTitle": "Zilong",
+    "portraitUrl": "/heroes/zilong.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "This was the Tianyin Swordmaster Sect, after all, known as the zenith of swordsmanship in all of the Cadia Riverlands. Duan Meng had roamed the Cadia Riverlands as an assassin to perfect his skills, becoming one with his sword, and was unri"
+  },
+  "Аргус": {
+    "wikiTitle": "Argus",
+    "portraitUrl": "/heroes/argus.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Взрывной урон"
+    ],
+    "summary": "Argus was never accepted, instead rejected from the day of his birth. This was all down to the age-old legend that pervaded the Land of Dawn, dictating that all angels were female–moreover, that those chosen by the Lord of Light to birth an"
+  },
+  "Ю Чжун": {
+    "wikiTitle": "Yu_Zhong",
+    "portraitUrl": "/heroes/yu-zhong.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Урон"
+    ],
+    "summary": "Lieh laid dormant for millennia as the Cadia Riverlands enjoyed peace and prosperity. From within, he slowly corrupted the Black Dragon until finally plunging him into darkness. Under Lieh's influence, the Black Dragon sought to use the Yin"
+  },
+  "Фрейя": {
+    "wikiTitle": "Freya",
+    "portraitUrl": "/heroes/freya.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "She stepped forth into the endless, howling blizzard, her heart set upon recovering the lost Aurora Heart. Never would she allow her sister's hands — hands worn raw from protecting others — to be stained with the mark of treachery, nor woul"
+  },
+  "Лапу-Лапу": {
+    "wikiTitle": "Lapu-Lapu",
+    "portraitUrl": "/heroes/lapu-lapu.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "From up on the peak, Lapu-Lapu looked down at the flames of the Moniyan camp at the foot of the mountain. He never thought he would once again step on to a battlefield, the kind of place he hated the most. But he knew that in order to prote"
+  },
+  "Руби": {
+    "wikiTitle": "Ruby",
+    "portraitUrl": "/heroes/ruby.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Реген"
+    ],
+    "summary": "The village where Ruby lived was attacked by werewolves. At the time of crisis, Roger appeared to help them repel the werewolves. Roger taught Ruby how to fight and gave her a sickle so that she could protect herself and the village."
+  },
+  "Алукард": {
+    "wikiTitle": "Alucard",
+    "portraitUrl": "/heroes/alucard.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "Alucard's father was a comrade-in-arms of Tigreal who disappeared in a battle with the Demons. Therefore, he hated darkness, joined the Monastery of Light, and swore to destory all Demons. But later he learned the hidden secrets of this bat"
+  },
+  "Бэйн": {
+    "wikiTitle": "Bane",
+    "portraitUrl": "/heroes/bane.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Взрывной урон"
+    ],
+    "summary": "This widely respected order lasted until the arrival of Bane and his men. Cruel, cunning, violent, and tyrannical&#8230; No list of adjectives commonly given to pirates would be enough to describe Bane's terrible reputation. Born into a fam"
+  },
+  "Альфа": {
+    "wikiTitle": "Alpha",
+    "portraitUrl": "/heroes/alpha.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Урон"
+    ],
+    "summary": "A pure cyborg made by Laboratory 1718. Tasked with hunting down and slaying Saber by its creator, Alpha's burning hatred for Saber makes him a candidate for the role."
+  },
+  "Леоморд": {
+    "wikiTitle": "Leomord",
+    "portraitUrl": "/heroes/leomord.png",
+    "role": "Боец",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "Once a sworn knight of Ridgeburg, Leomord was forced to shatter the oath he made with his own sword in an unfortunate turn of events. Since then, he had borne the curse of the Mist and guarded the land abandoned even by death. The light had"
+  },
+  "Тамуз": {
+    "wikiTitle": "Thamuz",
+    "portraitUrl": "/heroes/thamuz.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "In the deepest depths of the Abyss, molten magma churns at the birthplace of the formidable Fire Demons. Among them was Thamuz, who rose to become the mightiest Fire Demon and their leader. With his overwhelming strength and blazing temper,"
+  },
+  "Баданг": {
+    "wikiTitle": "Badang",
+    "portraitUrl": "/heroes/badang.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Взрывной урон"
+    ],
+    "summary": "Bryson Baugus (Pegasus and Sagittarius Seiya)"
+  },
+  "Сильванна": {
+    "wikiTitle": "Silvanna",
+    "portraitUrl": "/heroes/silvanna.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Урон"
+    ],
+    "summary": "The princess of the Moniyan Empire. After her younger brother disappeared, she took up the burden of the country and joined the Empire Chevaliers, becoming the best female knight of the Empire Chevaliers."
+  },
+  "Теризла": {
+    "wikiTitle": "Terizla",
+    "portraitUrl": "/heroes/terizla.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Контроль"
+    ],
+    "summary": "The once-revered master craftsman was now known as the notorious Executioner of the Abyss, but Terizla didn't care. From the moment he was framed as a heretic by the Church, he had been wielding his hammer solely for revenge, for the day he"
+  },
+  "Минситтхар": {
+    "wikiTitle": "Minsitthar",
+    "portraitUrl": "/heroes/minsitthar.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Контроль"
+    ],
+    "summary": "A prince of the Vonetis Sea's Mahar Pura, good at fighting and winning. He was expelled by his father because of a heretical love affair he had. When his brother raised the flag of rebellion, Minsitthar, who was in exile, returned to his mo"
+  },
+  "Маша": {
+    "wikiTitle": "Masha",
+    "portraitUrl": "/heroes/masha.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Урон"
+    ],
+    "summary": "Leader of the Sami people who lives in the Northern Vale. After the wandering pirates of the Frozen Ocean began to invade the Northern Vale. Masha fought constantly with the pirates, and insisted on finding the Direbears, who had been scatt"
+  },
+  "Хильда": {
+    "wikiTitle": "Hilda",
+    "portraitUrl": "/heroes/hilda.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Реген"
+    ],
+    "summary": "In the resource-scarce Northern Vale, tribal conflict was as constant as the year-long ice and snow. The strongest tribes would earn the rights to possess the largest and easiest hunting grounds. This was even more true for the Garland trib"
+  },
+  "Диррот": {
+    "wikiTitle": "Dyrroth",
+    "portraitUrl": "/heroes/dyrroth.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Взрывной урон"
+    ],
+    "summary": "‎Dyrroth, once the Prince of Light from the Moniyan Empire, has become the Abyss's most defiant Son of Darkness. Bound by blood, his sister Silvanna never gave up her vigilant search for him, while Alice, his abductor, meticulously shaped h"
+  },
+  "Мартис": {
+    "wikiTitle": "Martis",
+    "portraitUrl": "/heroes/martis.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Врыв"
+    ],
+    "summary": "However, in the innumerable eons of Shura history, none managed to conquer the fabled three thousand worlds, until Martis appeared. With ambition and determination capable of shaking the very heavens, Martis trained every day of his life to"
+  },
+  "Хелкурт": {
+    "wikiTitle": "Helcurt",
+    "portraitUrl": "/heroes/helcurt.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Взрывной урон"
+    ],
+    "summary": "Helcurt was born into the Styx Clan of the Abyss and bore the stigma of his clan's betrayal against the Lord of the Abyss. However, in a twist of fate, he was put on the Tribunal tasked with executing traitors for the Lord. To survive, Helc"
+  },
+  "Сэйбер": {
+    "wikiTitle": "Saber",
+    "portraitUrl": "/heroes/saber.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Finisher"
+    ],
+    "summary": "As soon as he was old enough to pick up a bamboo sword, Duan Meng was determined to become a great swordmaster. While everyone else was still sleeping, he would already be practicing hard, and would continue until the sun set and the moon w"
+  },
+  "Бенедетта": {
+    "wikiTitle": "Benedetta",
+    "portraitUrl": "/heroes/benedetta.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "For these people, the name of Benedetta brings hope and a sense of security. This courageous, persevering female ranger leads a team and fights in the land south to the Rantha Mountains, protecting the scattered settlement set up by the las"
+  },
+  "Джулиан": {
+    "wikiTitle": "Julian",
+    "portraitUrl": "/heroes/julian.png",
+    "role": "Боец",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "On a winter's night ten years ago, a snowstorm raged over the citadel of the Free Smiths' Guild."
+  },
+  "Джой": {
+    "wikiTitle": "Joy",
+    "portraitUrl": "/heroes/joy.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "The moment the lightning struck her chest, the Leonin girl couldn't help but think about this question."
+  },
+  "Аамон": {
+    "wikiTitle": "Aamon",
+    "portraitUrl": "/heroes/aamon.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "He is the first hero listed alphabetically."
+  },
+  "Хаябуса": {
+    "wikiTitle": "Hayabusa",
+    "portraitUrl": "/heroes/hayabusa.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "As descendants of the Shadow Sect, Hayabusa and his brother underwent rigorous training from childhood. Even as a young boy, Hayabusa knew his brother's skills far surpassed his own. But what truly seemed beyond his reach was his brother's "
+  },
+  "Ланселот": {
+    "wikiTitle": "Lancelot",
+    "portraitUrl": "/heroes/lancelot.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "As the eldest son of Duke Baroque, Lancelot was born rebellious. Dead set on resisting the political marriage arranged for him by his father, he traveled the country and led a licentious life instead. After being wounded at a drunken brawl "
+  },
+  "Селена": {
+    "wikiTitle": "Selena",
+    "portraitUrl": "/heroes/selena.png",
+    "role": "Убийца",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Finisher"
+    ],
+    "summary": "The Dark Elf Selena had been dependent on her sister Karina since childhood. Selena maintained her innocent nature under the protection of her sister, until she discovered the dirty things her sister Karina had done for her. She thought tha"
+  },
+  "Карина": {
+    "wikiTitle": "Karina",
+    "portraitUrl": "/heroes/karina.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "Karina is the best killer among the Dark Elves who lived codependently with her younger sister Selena. But as the older sister, Karina failed to prevent Selena from dedicating herself to the Abyss. In order to stop her sister's evil deeds, "
+  },
+  "Наталья": {
+    "wikiTitle": "Natalia",
+    "portraitUrl": "/heroes/natalia.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Finisher"
+    ],
+    "summary": "Наталья — Bright Claw"
+  },
+  "Нолан": {
+    "wikiTitle": "Nolan",
+    "portraitUrl": "/heroes/nolan.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "As the day dawned, a man stood in front of a tombstone."
+  },
+  "Гусион": {
+    "wikiTitle": "Gusion",
+    "portraitUrl": "/heroes/gusion.png",
+    "role": "Убийца",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Урон"
+    ],
+    "summary": "Although he was born into the most powerful magic family on the continent, Gusion is not interested in magic. He is keen to draw inspiration from the holy light to develop new fighting skills. In the end, Gusion left the family."
+  },
+  "Линг": {
+    "wikiTitle": "Ling",
+    "portraitUrl": "/heroes/ling.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Взрывной урон"
+    ],
+    "summary": "Ling was not like the other members of the Finch Sect—different in talent and circumstance. And he was treated differently by the elder."
+  },
+  "Фанни": {
+    "wikiTitle": "Fanny",
+    "portraitUrl": "/heroes/fanny.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Finisher"
+    ],
+    "summary": "Therefore, ever since she was a child, Fanny had been asked to study painting and design art. The elders of the family hoped that she could become a famous artist or designer, and help manage the family’s business. But Fanny regarded this a"
+  },
+  "Ханзо": {
+    "wikiTitle": "Hanzo",
+    "portraitUrl": "/heroes/hanzo.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "A genius ninja of the Shadow Sect in the Scarlet Shadow. In order to pursue great power, he absorbed the \"Hanekage\" into his body, and used the enemy's flesh and blood to provide nourishment for the \"Hanekage\". After gaining power, he took "
+  },
+  "Чжусинь": {
+    "wikiTitle": "Zhuxin",
+    "portraitUrl": "/heroes/zhuxin.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Контроль"
+    ],
+    "summary": "The city of Zhu'an, a dreamlike place where the supernatural can be found in every nook and cranny."
+  },
+  "Эсмеральда": {
+    "wikiTitle": "Esmeralda",
+    "portraitUrl": "/heroes/esmeralda.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Урон"
+    ],
+    "summary": "Born into a family of Agelta astrologers, she is the greatest astrologers on the Land of Dawn. Through the treasure star-moon box, she learned the fact that the tyrant Khufra was about to wake up. The re-sealing of Khufra became her new mis"
+  },
+  "Алиса": {
+    "wikiTitle": "Alice",
+    "portraitUrl": "/heroes/alice.png",
+    "role": "Танк",
+    "lane": "Линия опыта",
+    "difficulty": "Средняя",
+    "tags": [
+      "Врыв",
+      "Реген"
+    ],
+    "summary": "Upon her throne in the Sanguine Lair, with blood straining the hem of her dress, Alice looked down at those who knelt before her and asked with a slight smile \"What is love?\""
+  },
+  "Новария": {
+    "wikiTitle": "Novaria",
+    "portraitUrl": "/heroes/novaria.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "Novaria woke up in the silence of the night. She found herself in the vast, empty darkness once again, floating among the remains of the Star Atlas."
+  },
+  "Ксавье": {
+    "wikiTitle": "Xavier",
+    "portraitUrl": "/heroes/xavier.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Защита"
+    ],
+    "summary": "Yuichi Nakamura (悠一 中村) (Satoru Gojo Skin)"
+  },
+  "Валентина": {
+    "wikiTitle": "Valentina",
+    "portraitUrl": "/heroes/valentina.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Finisher"
+    ],
+    "summary": "As the house patriarch's eldest daughter, Valentina had been given high hopes since she was born. She underwent rigorous training and grew up into a proud perfectionist, the heir most qualified to lead this noble house."
+  },
+  "Харли": {
+    "wikiTitle": "Harley",
+    "portraitUrl": "/heroes/harley.png",
+    "role": "Убийца",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "As the only son of Duke Vance, Harley lost his mother soon after he was born; and in that political battle, Lesley's father, the leader of the Duke's Guards, also gave his life protecting the Duke."
+  },
+  "Кагура": {
+    "wikiTitle": "Kagura",
+    "portraitUrl": "/heroes/kagura.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Finisher"
+    ],
+    "summary": "As time went on, Kagura learned to find her own peace within the Scarlet Shadow. She observed the ways of the ninja and cared for those exhausted from training. A young Shadow Sect member named Hayabusa told her they strived tirelessly for "
+  },
+  "Вейл": {
+    "wikiTitle": "Vale",
+    "portraitUrl": "/heroes/vale.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Контроль"
+    ],
+    "summary": "A magician of Wind Fort and the only genius in the entire family who can change the form of wind magic at will. Once a close friend of Valir of Fire Throat. After the changes in the Land of Fire and Valir left his hometown, Vale has always "
+  },
+  "Заск": {
+    "wikiTitle": "Zhask",
+    "portraitUrl": "/heroes/zhask.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "In the vast universe, there are countless unknown planets and mysterious regions."
+  },
+  "Юдора": {
+    "wikiTitle": "Eudora",
+    "portraitUrl": "/heroes/eudora.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Взрывной урон"
+    ],
+    "summary": "Eudora is a Light Elf who possesses a high level of magical talent, yet always loses control of her emotions because of her being discriminated against due to her Elf status. Later, she was discovered by the mentor of the Magic Academy, The"
+  },
+  "Ло Йи": {
+    "wikiTitle": "Luo_Yi",
+    "portraitUrl": "/heroes/luo-yi.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Поддержка",
+      "Контроль"
+    ],
+    "summary": "The first time Luo Yi asked the Grand Sorceress this question, she sighed deeply and gently patted Luo Yi on the head."
+  },
+  "Ив": {
+    "wikiTitle": "Yve",
+    "portraitUrl": "/heroes/yve.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "Yve simply glanced at Aurora with indifference, then turned and left. Just as Aurora was hesitating about whether to chase down this mysterious visitor, Yve released an explosion of tremendous energy, closing the time rift temporarily. She "
+  },
+  "Фарса": {
+    "wikiTitle": "Pharsa",
+    "portraitUrl": "/heroes/pharsa.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "As princess of the Crow Clan of Askati Forest, she was born with mutated blood. The mutation could gain her amazing abilities if she is awakened. When Alice invaded Askati Forest, the awakened Pharsa drove Alice away and lost her eyesight. "
+  },
+  "Циклоп": {
+    "wikiTitle": "Cyclops",
+    "portraitUrl": "/heroes/cyclops.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Контроль"
+    ],
+    "summary": "Циклоп — Starsoul Magician"
+  },
+  "Чан’Э": {
+    "wikiTitle": "Chang'e",
+    "portraitUrl": "/heroes/chang-e.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Взрывной урон"
+    ],
+    "summary": "Every time the Great Dragon, enjoyed a peaceful afternoon, he would most probably smell the rotten scent of trouble and soon enough, some of the servants in the Sanctuary would come running over to him, only to tell him that Chang'e had yet"
+  },
+  "Лилия": {
+    "wikiTitle": "Lylia",
+    "portraitUrl": "/heroes/lylia.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Урон"
+    ],
+    "summary": "A descendant of the great magician of the Magic Academy and known as the \"Little Witch\". Though at a young age, she has mastered the techniques to control little creature \"Gloom\"."
+  },
+  "Харит": {
+    "wikiTitle": "Harith",
+    "portraitUrl": "/heroes/harith.png",
+    "role": "Маг",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Преследование",
+      "Урон"
+    ],
+    "summary": "Харит — Time Traveler Imperial Master of Magic Master of Magic Inspirer of Lightborn Chevaliers"
+  },
+  "Кадита": {
+    "wikiTitle": "Kadita",
+    "portraitUrl": "/heroes/kadita.png",
+    "role": "Убийца",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Врыв"
+    ],
+    "summary": "The Queen of the Southern Seas, Kadita, was once the princess of a small island nation. Admired by everyone, Kadita was considered by all to be genuine, intelligent, and kind-hearted. However, fate oftentimes finds its way to hit people wit"
+  },
+  "Люнокс": {
+    "wikiTitle": "Lunox",
+    "portraitUrl": "/heroes/lunox.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Урон"
+    ],
+    "summary": "Lunox was born with magical powers, and her dreamworld reflects and changes the real world. With this power, she uses her dreamworld to temporarily maintain the balance of energy between order and chaos. But as the power of order and the po"
+  },
+  "Валир": {
+    "wikiTitle": "Valir",
+    "portraitUrl": "/heroes/valir.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон",
+      "Защита"
+    ],
+    "summary": "In his hometown of Agelta, he showed an amazing talent for arcane energy manipulation when he first arrived at the Magic Academy, so he was valued by his mentor Gord. But Gord got very angry when he discovered that he had incorporated the s"
+  },
+  "Аврора": {
+    "wikiTitle": "Aurora",
+    "portraitUrl": "/heroes/aurora.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Пок"
+    ],
+    "summary": "Aurora's fingertips wield the power of frigid snow, but how come she possesses such power? What kind of past is hidden in the memories she has lost?"
+  },
+  "Нана": {
+    "wikiTitle": "Nana",
+    "portraitUrl": "/heroes/nana.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Взрывной урон"
+    ],
+    "summary": "Leonins were the most peculiar race in this forest. They were few in number, but they were born with a cute appearance, agile demeanor, and some talent for using spiritual power. They used their spiritual power to bake apple pies, catch fis"
+  },
+  "Вексана": {
+    "wikiTitle": "Vexana",
+    "portraitUrl": "/heroes/vexana.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Контроль"
+    ],
+    "summary": "She glanced over the letter the Duke sent to introduce her to her future home:"
+  },
+  "Сесилион": {
+    "wikiTitle": "Cecilion",
+    "portraitUrl": "/heroes/cecilion.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Взрывной урон"
+    ],
+    "summary": "Many years ago, enjoying the night opera performed by Cecilion was the most popular form of entertainment for the people of Avalor. It was always full house at the theatre, each time this famous Opera actor performed. Everyone was attracted"
+  },
+  "Горд": {
+    "wikiTitle": "Gord",
+    "portraitUrl": "/heroes/gord.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Взрывной урон"
+    ],
+    "summary": "One of the best students of the Magic Academy, but he mixed ancient sorcery into the process of practicing arcane arts, which led to him being possessed by the Demons. It was lucky that Elward acted in a timely manner, helping Gord control "
+  },
+  "Одетта": {
+    "wikiTitle": "Odette",
+    "portraitUrl": "/heroes/odette.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Пок"
+    ],
+    "summary": "As the daughter of Prince Alvin, Princess Odette was a romantic that seemed a well-behaved, obedient lady but actually yearned for adventures instead. After she became acquainted with Lancelot and rescued him in a duel ruckus, Odette slowly"
+  },
+  "Мелисса": {
+    "wikiTitle": "Melissa",
+    "portraitUrl": "/heroes/melissa.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "They lived a hard life, but Melissa always wore a clean, pretty dress and shoes, the worn-out parts carefully patched up in adorable patterns. She was naughty, but she was also thoughtful and sensible. When she was in the shop, she'd help h"
+  },
+  "Натан": {
+    "wikiTitle": "Natan",
+    "portraitUrl": "/heroes/natan.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Урон"
+    ],
+    "summary": "The people cast their gazes skyward, seeking out of the source of this divine light. It was then that they realized – this was a sign that the Lord of Light has awakened, too."
+  },
+  "Беатрис": {
+    "wikiTitle": "Beatrix",
+    "portraitUrl": "/heroes/beatrix.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "With the endowed means and liberty granted by her family, Beatrix spent her free-spirited childhood under Morgan's doting care. As such, she gained a penchant for mischief, and became a stubborn and often capricious individual."
+  },
+  "Грейнджер": {
+    "wikiTitle": "Granger",
+    "portraitUrl": "/heroes/granger.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Finisher"
+    ],
+    "summary": "He walked quietly, the bright red scarf around his neck giving off an eerie aura. His skin was as pale as parchment, with a high collar covering half his face, revealing only a pair of somber eyes"
+  },
+  "Иксия": {
+    "wikiTitle": "Ixia",
+    "portraitUrl": "/heroes/ixia.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "Born into a tribe of Sand Hunters, Ixia was honed by the harsh desert environment into a cunning leader at a very young age. While most Sand Hunters are only concerned about plunder, Ixia was always had a fondness for inventing gadgets and "
+  },
+  "Броуди": {
+    "wikiTitle": "Brody",
+    "portraitUrl": "/heroes/brody.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Finisher"
+    ],
+    "summary": "Brody lost his memory and wandered aimlessly between the villages of the Barren Lands, but there was always a voice in his heart asking him to hunt the Demons. In countless battles, Brody gradually recalled his past. Once, because of his mi"
+  },
+  "Ван Ван": {
+    "wikiTitle": "Wanwan",
+    "portraitUrl": "/heroes/wanwan.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Can a young girl just venturing into the world bear the duty of protecting all of Cadia Riverlands? Despite everything she's experienced, Wanwan still has many questions and has decided to set out into the vast world to find her own truth."
+  },
+  "Ханаби": {
+    "wikiTitle": "Hanabi",
+    "portraitUrl": "/heroes/hanabi.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "Dark and frigid, yet tranquil. She floated atop the water as if suspended in mid-air. Thick, impenetrable mist swirled all around her. Amongst the darkness, the only light was a cluster of Higanbana off in the distance. They were a brillian"
+  },
+  "Бруно": {
+    "wikiTitle": "Bruno",
+    "portraitUrl": "/heroes/bruno.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Bruno's duties as the captain of the Eruditio Rangers kept him very busy, but what little spare time he did have was spent playing football with the children at the market. He was always cheerful and enthusiastic, and would bring gifts and "
+  },
+  "Мия": {
+    "wikiTitle": "Miya",
+    "portraitUrl": "/heroes/miya.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "According to \"Sale Time,\" she is the first hero in the game. She is also the game's official mascot, appearing at the end of every trailer, advertisement, and MLBB app icon."
+  },
+  "Клауд": {
+    "wikiTitle": "Claude",
+    "portraitUrl": "/heroes/claude.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Взрывной урон",
+      "Преследование"
+    ],
+    "summary": "Growing up in such a place as an orphan, Claude soon learned how to fight, lie, gamble and steal: tricks of the trade he had to rely upon to survive. He was especially talented in the latter, and no cutpurse he'd ever met matched him when i"
+  },
+  "Ли Сун-Син": {
+    "wikiTitle": "Yi_Sun-shin",
+    "portraitUrl": "/heroes/yi-sun-shin.png",
+    "role": "Убийца",
+    "lane": "Лес",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Преследование"
+    ],
+    "summary": "But this bursting city never had one day of peace, ever since its establishment. Pirates from the Frozen Sea and the Sea of Hope had been invading this city, raiding the harbor and plundering the merchant ships. After years of failed resist"
+  },
+  "Лейла": {
+    "wikiTitle": "Layla",
+    "portraitUrl": "/heroes/layla.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "Meanwhile, Layla's only blood relative; the old but still strong-as-a-bull, former captain of the Eruditio Rangers, Thomas, had never shown signs of joy. Sitting in a backlit room, his silhouette was like the distant shadow of the lofty mou"
+  },
+  "Клинт": {
+    "wikiTitle": "Clint",
+    "portraitUrl": "/heroes/clint.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Clint is a sheriff in a small western town. He ordered the execution of Kane's nephew Blandy. The residents were afraid of Kane so they had ended Blandy over to a gang and expelled Clint. But Blandy still didn't let the town go. Clint came "
+  },
+  "Пополь и Купа": {
+    "wikiTitle": "Popol_and_Kupa",
+    "portraitUrl": "/heroes/popol-and-kupa.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пуш",
+      "Взрывной урон"
+    ],
+    "summary": "Popol is a naughty boy who has ambitions and lofty ideals but is not understood. In order to prove himself, he went alone to hunt down the Icefield Dire Wolves, but accidentally fell into a trap. There was also an Dire Wolf called Kupa insi"
+  },
+  "Иритель": {
+    "wikiTitle": "Irithel",
+    "portraitUrl": "/heroes/irithel.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Иритель — Jungle Heart"
+  },
+  "Москов": {
+    "wikiTitle": "Moskov",
+    "portraitUrl": "/heroes/moskov.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Преследование"
+    ],
+    "summary": "I guess you are an exception among this pitiful flock."
+  },
+  "Кэрри": {
+    "wikiTitle": "Karrie",
+    "portraitUrl": "/heroes/karrie.png",
+    "role": "Стрелок",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Урон"
+    ],
+    "summary": "Karrie was trained by the Empire to become a war machine from when she was a child because of her incredible talent. After one battle, the seriously wounded Karrie fused with the consciousness of an alien prophet, so she knew the fate of th"
+  },
+  "Лесли": {
+    "wikiTitle": "Lesley",
+    "portraitUrl": "/heroes/lesley.png",
+    "role": "Убийца",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Finisher",
+      "Взрывной урон"
+    ],
+    "summary": "Lesley grew up in the Vance household, where her father presided over the noble family's security. During an unexpected attack by a rival family, Lesley's father was killed. As the assailants approached the Vance household, Lesley took up h"
+  },
+  "Кимми": {
+    "wikiTitle": "Kimmy",
+    "portraitUrl": "/heroes/kimmy.png",
+    "role": "Маг",
+    "lane": "Линия золота",
+    "difficulty": "Средняя",
+    "tags": [
+      "Урон"
+    ],
+    "summary": "Born into a traditional military family in the Moniyan Empire, she received military education from an early age, so she was a little boyish. At the same time, Kimmy is not bound by tradition. She is obsessed with technology and inventions "
+  },
+  "Флорин": {
+    "wikiTitle": "Floryn",
+    "portraitUrl": "/heroes/floryn.png",
+    "role": "Поддержка",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Пок",
+      "Защита"
+    ],
+    "summary": "While creating the Oasis, Belerick unintentionally poured more power into the little flower, and the overflowing energy condensed into a glowing seed. The little flower, however, underwent an even more peculiar transition. It turned into a "
+  },
+  "Кайя": {
+    "wikiTitle": "Kaja",
+    "portraitUrl": "/heroes/kaja.png",
+    "role": "Боец",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Врыв"
+    ],
+    "summary": "Living in the Celestial Palace where the gods inhabit, he is the leader of the Nazar who is responsible for guarding the Celestial Palace. Being the incarnation of the Eagle Angel, he resists the Empire's invasion of the Celestial Palace ho"
+  },
+  "Чип": {
+    "wikiTitle": "Chip",
+    "portraitUrl": "/heroes/chip.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Поддержка",
+      "Контроль"
+    ],
+    "summary": "You must be shocked that, I, the carefree Chip, would ever write a letter, right?"
+  },
+  "Дигги": {
+    "wikiTitle": "Diggie",
+    "portraitUrl": "/heroes/diggie.png",
+    "role": "Поддержка",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Пок"
+    ],
+    "summary": "Through, the use of his \"Time Nest,\" Diggie can control the flow of time. He is also able to release his friends from the physical shackles of time, taking them along with him. Beware though, for if you anger him, be prepared for the taste "
+  },
+  "Анджела": {
+    "wikiTitle": "Angela",
+    "portraitUrl": "/heroes/angela.png",
+    "role": "Поддержка",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Поддержка"
+    ],
+    "summary": "Dr. Baker was one of the founders of Lab 1718, an institution created with the aim of bringing peace to the world. But as his co-founders fell deeper and deeper into their depraved human weaponization experiments, Dr. Baker felt he had no c"
+  },
+  "Рафаэла": {
+    "wikiTitle": "Rafaela",
+    "portraitUrl": "/heroes/rafaela.png",
+    "role": "Поддержка",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Защита"
+    ],
+    "summary": "Rafaela and her elder brother Argus are both angels, but Argus was treated differently because of his status as a male target. All praise was given to Rafaela, and all criticism was left to Argus. After a series of events that were left to "
+  },
+  "Эстес": {
+    "wikiTitle": "Estes",
+    "portraitUrl": "/heroes/estes.png",
+    "role": "Поддержка",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Реген",
+      "Защита"
+    ],
+    "summary": "The Elf King who ruled the Moon Elves fell into a deep sleep after contracting a serious injury of the Second Plane War. When the Moon Elves were once again in imminent danger because of the awakening of the Abyss, he woke up early on a nig"
+  },
+  "Кармилла": {
+    "wikiTitle": "Carmilla",
+    "portraitUrl": "/heroes/carmilla.png",
+    "role": "Танк",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Контроль",
+      "Урон"
+    ],
+    "summary": "One day, as the curtains called, Cecilion and Carmilla's eyes met. The flames of passion ignited between them. And like a bolt of lightning cracking open the dark night sky, they instantly fell in love."
+  },
+  "Фарамис": {
+    "wikiTitle": "Faramis",
+    "portraitUrl": "/heroes/faramis.png",
+    "role": "Маг",
+    "lane": "Мид",
+    "difficulty": "Средняя",
+    "tags": [
+      "Защита",
+      "Врыв"
+    ],
+    "summary": "A gifted physician who came to Necrokeep to study the mysterious plague. Instead of finding the key to controlling life and death, he met Vexana, duchess of the cursed land and the girl who'd brought sunshine to his gloomy life twice. Vowin"
+  },
+  "Матильда": {
+    "wikiTitle": "Mathilda",
+    "portraitUrl": "/heroes/mathilda.png",
+    "role": "Убийца",
+    "lane": "Роум",
+    "difficulty": "Средняя",
+    "tags": [
+      "Инициация",
+      "Защита"
+    ],
+    "summary": "The tribe where Mathilda lives has guarded the Holy Mountain for generations. Once, members of the tribe rescued a group of sand hunters under Kane, but unexpectedly they bit the hand that fed them by taking the Holy Mountain as their own. "
+  }
+}
