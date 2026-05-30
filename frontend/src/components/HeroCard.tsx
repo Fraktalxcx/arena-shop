@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import type { HeroCard as HeroCardModel } from '../data/hero-types'
+import { publicAsset } from '../utils/publicAsset'
 import './HeroCard.css'
 
 type Props = {
@@ -14,7 +15,7 @@ export function HeroCard({ hero }: Props) {
           {hero.portraitUrl ? (
             <div className="hero-card-portrait">
               <img
-                src={hero.portraitUrl}
+                src={publicAsset(hero.portraitUrl)}
                 alt={hero.name}
                 loading="lazy"
                 decoding="async"

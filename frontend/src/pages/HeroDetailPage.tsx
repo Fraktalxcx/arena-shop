@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { getHeroById } from '../data/heroes'
+import { publicAsset } from '../utils/publicAsset'
 import './HeroDetailPage.css'
 
 export function HeroDetailPage() {
@@ -44,7 +45,7 @@ export function HeroDetailPage() {
         {hero.portraitUrl ? (
           <div className="hero-detail-portrait">
             <img
-              src={hero.portraitUrl}
+              src={publicAsset(hero.portraitUrl)}
               alt={hero.name}
               loading="eager"
               decoding="async"

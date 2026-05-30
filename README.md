@@ -11,12 +11,34 @@
 - Создать мощный backend на `FastAPI` с AI-рекомендациями
 - Защитить приложение `Playwright` e2e-тестами
 
+## Live demo
+
+- **GitHub Pages:** https://fraktalxcx.github.io/arena-shop/
+- **Репозиторий:** https://github.com/Fraktalxcx/arena-shop
+
+На Pages деплоится только `frontend` (статика). Backend и e2e — в планах, на работу сайта сейчас не влияют.
+
 ## Структура
 
-- `frontend` — клиентское приложение.
-- `backend` — API, бизнес-логика, работа с БД и AI.
-- `tests-e2e` — end-to-end тесты.
+- `frontend` — клиентское приложение (деploy на GitHub Pages).
+- `backend` — API, бизнес-логика, работа с БД и AI (пока только README).
+- `tests-e2e` — end-to-end тесты (пока только README).
 - `docs` — документация по архитектуре, SQL и собеседованию.
+
+## Деплой на GitHub Pages
+
+1. Push в ветку `main` — workflow `.github/workflows/deploy-pages.yml` собирает `frontend` и публикует `dist`.
+2. В GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions** (один раз).
+3. Локальная проверка production-сборки:
+
+```bash
+cd frontend
+npm install
+npm run build
+npm run preview
+```
+
+Открой http://localhost:4173/arena-shop/ — так же будет на GitHub Pages.
 
 ## 🗺️ Этапы боевой подготовки
 
