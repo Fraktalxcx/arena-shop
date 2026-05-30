@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
+import { HashNavLink } from '../components/HashNavLink'
 import { getHeroById } from '../data/heroes'
 import { publicAsset } from '../utils/publicAsset'
 import './HeroDetailPage.css'
@@ -101,9 +102,9 @@ export function HeroDetailPage() {
       </div>
 
       <footer className="hero-detail-footer">
-        <Link to="/#heroes" className="hero-detail-back">
+        <HashNavLink id="heroes" className="hero-detail-back">
           ← К списку героев
-        </Link>
+        </HashNavLink>
       </footer>
     </article>
   )

@@ -1,9 +1,13 @@
 import { observer } from 'mobx-react-lite'
 import { Link } from 'react-router-dom'
 import { HeroCard } from '../components/HeroCard'
+import { HashNavLink } from '../components/HashNavLink'
+import { useScrollToHash } from '../hooks/useScrollToHash'
 import { heroesStore } from '../stores/heroesStore'
 
 export const HomePage = observer(function HomePage() {
+  useScrollToHash()
+
   return (
     <>
       <section className="hero">
@@ -13,12 +17,12 @@ export const HomePage = observer(function HomePage() {
           деталях героя — лучшие сборки, мини-гайд и базовая аналитика.
         </p>
         <div className="hero-actions">
-          <Link to="/#meta" className="btn-link primary">
+          <HashNavLink id="meta" className="btn-link primary">
             Открыть мету патча
-          </Link>
-          <Link to="/#heroes" className="btn-link ghost">
+          </HashNavLink>
+          <HashNavLink id="heroes" className="btn-link ghost">
             Смотреть всех героев
-          </Link>
+          </HashNavLink>
         </div>
       </section>
 

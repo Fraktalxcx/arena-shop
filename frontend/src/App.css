@@ -260,7 +260,7 @@ button.ghost {
   grid-template-columns: repeat(auto-fill, minmax(252px, 1fr));
   gap: 10px;
   margin: 14px auto 0;
-  align-items: stretch;
+  align-items: start;
   max-width: 1080px;
 }
 

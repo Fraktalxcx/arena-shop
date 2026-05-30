@@ -1,4 +1,5 @@
 import { Link, Outlet } from 'react-router-dom'
+import { HashNavLink } from './HashNavLink'
 
 export function PageLayout() {
   return (
@@ -8,9 +9,9 @@ export function PageLayout() {
           <p className="brand">MLBB База героев</p>
         </Link>
         <nav className="nav">
-          <Link to="/#meta">Мета</Link>
-          <Link to="/#heroes">Герои</Link>
-          <Link to="/#template">Шаблон карточки</Link>
+          <HashNavLink id="meta">Мета</HashNavLink>
+          <HashNavLink id="heroes">Герои</HashNavLink>
+          <HashNavLink id="template">Шаблон карточки</HashNavLink>
         </nav>
       </header>
       <Outlet />
